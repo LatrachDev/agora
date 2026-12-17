@@ -1,0 +1,208 @@
+.agora-v2 .portfolio-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  width: 100%;
+  max-width: none;
+  min-height: calc(100svh - 84px);
+  padding: clamp(48px, 6vw, 130px)
+    max(6vw, calc((100% - var(--content-width)) / 2));
+  background: #122030;
+  color: white;
+}
+.agora-v2 .hero-copy {
+  position: relative;
+  z-index: 1;
+  width: min(54%, 65ch);
+}
+.agora-v2 .hero-copy .eyebrow,
+.agora-v2 .hero-copy h1 {
+  color: white;
+}
+.agora-v2 .hero-copy h1 {
+  font-weight: 650;
+  font-size: clamp(38px, 3.7vw, 60px);
+}
+@media (min-width: 1720px) {
+  .agora-v2 .hero-copy h1 {
+    font-size: clamp(60px, 3.3vw, 120px);
+  }
+}
+.agora-v2 .hero-copy em {
+  display: block;
+  color: #bf9e59;
+}
+.agora-v2 .hero-copy p {
+  margin: clamp(22px, 2.8vw, 54px) 0;
+}
+.agora-v2 .portfolio-hero > .hero-copy + div,
+.agora-v2 .v2-panorama,
+.agora-v2 .v2-panorama:after,
+.agora-v2 .v2-panorama:before {
+  position: absolute;
+  inset: 0;
+}
+.agora-v2 .v2-panorama img {
+  object-fit: cover;
+  object-position: 65% center;
+}
+.agora-v2 .v2-panorama:before,
+.agora-v2 .v2-panorama:after {
+  content: "";
+  z-index: 1;
+}
+.agora-v2 .v2-panorama:before {
+  backdrop-filter: blur(7px);
+  mask-image: linear-gradient(90deg, black 0%, black 31%, transparent 78%);
+}
+.agora-v2 .v2-panorama:after {
+  background: linear-gradient(
+    90deg,
+    rgba(3, 12, 23, 0.83),
+    rgba(7, 16, 24, 0.54) 39%,
+    rgba(7, 16, 24, 0.1) 74%,
+    transparent
+  );
+}
+.agora-v2 .association-photo {
+  aspect-ratio: 1.56;
+  border-radius: 26% 3px 26% 3px;
+}
+.agora-v2 .association-layout h2,
+.agora-v2 .v2-services h2,
+.agora-v2 .band dt {
+  color: #bf9e59;
+  font-weight: 650;
+}
+.agora-v2 .v2-services .cta {
+  margin-top: 1.4em;
+}
+.agora-v2 .v2-sea {
+  position: relative;
+  isolation: isolate;
+  background: #0b2139;
+  color: white;
+}
+.agora-v2 .v2-film,
+.agora-v2 .v2-sea:before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.agora-v2 .v2-sea:before {
+  content: "";
+  background: rgb(0 0 0 / 50%);
+  z-index: 1;
+}
+.agora-v2 .v2-sea-copy {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  width: min(88%, max(760px, 49vw));
+}
+.agora-v2 .v2-sea-copy .eyebrow {
+  justify-content: center;
+  color: white;
+}
+.agora-v2 .v2-sea-copy .eyebrow:after {
+  content: "";
+  width: 32px;
+  height: 2px;
+  background: var(--accent);
+}
+.agora-v2 .v2-sea-copy h2 {
+  margin-inline: auto;
+  color: #bf9e59;
+  font-weight: 650;
+}
+.agora-v2 .v2-sea-copy > p {
+  margin-inline: auto;
+  text-wrap: pretty;
+}
+.agora-v2 .v2-opportunities {
+  text-align: left;
+  margin: 2em auto;
+}
+.agora-v2 .opps li {
+  color: white;
+  border-color: #ffffffaa;
+}
+.agora-v2 .v2-sea-end {
+  font-size: 0.9em;
+}
+.agora-v2 .band {
+  background: white;
+  color: var(--primary);
+  padding-block: clamp(64px, 7vw, 160px);
+}
+.agora-v2 .band h2 {
+  max-width: 18ch;
+  font-size: clamp(34px, 3.1vw, 100px);
+  color: var(--primary);
+  margin-bottom: 1.3em;
+}
+.agora-v2 .band dt {
+  font-family: var(--sans);
+  font-size: clamp(24px, 2.1vw, 74px);
+}
+@media (min-width: 900px) and (min-height: 700px) and (prefers-reduced-motion: no-preference) {
+  .agora-v2 .portfolio-hero {
+    position: sticky;
+  }
+}
+@media (max-width: 760px) {
+  .agora-v2 .portfolio-hero {
+    padding: 50px 6%;
+    min-height: calc(100svh - 68px);
+  }
+  .agora-v2 .hero-copy {
+    width: min(100%, 34rem);
+  }
+  .agora-v2 .v2-panorama:after {
+    background: linear-gradient(90deg, #061426db, #06142685 80%, #06142660);
+  }
+  .agora-v2 .association-layout figure {
+    order: 2;
+  }
+  .agora-v2 .v2-sea-copy {
+    width: 88%;
+  }
+}
+
+/* Keep the image and its backdrop filter behind the independently animated copy. */
+.agora-v2 .portfolio-hero > .hero-copy + div {
+  isolation: isolate;
+  z-index: 0;
+  pointer-events: none;
+}
+.agora-v2 .portfolio-hero > .hero-copy { z-index: 2; }
+
+/* One viewport, including the sticky navigation above the hero. */
+.agora-v2 { --v2-navbar-height: 84px; }
+.agora-v2 .portfolio-hero {
+  height: calc(100dvh - var(--v2-navbar-height));
+  min-height: 0;
+  padding-block: clamp(20px, 4dvh, 70px);
+}
+@media (max-width: 760px) {
+  .agora-v2 { --v2-navbar-height: 68px; }
+  .agora-v2 .hero h1 { font-size: clamp(30px, 5.5dvh, 52px); }
+  .agora-v2 .hero-copy p { margin-block: clamp(12px, 2.5dvh, 24px); }
+}
+@media (max-height: 700px) {
+  .agora-v2 .hero h1 { font-size: clamp(24px, 6dvh, 44px); margin-block: 10px; }
+  .agora-v2 .hero-copy p { font-size: 14px; margin-block: 12px; }
+  .agora-v2 .hero-copy .eyebrow { font-size: 9px; margin-bottom: 10px; }
+}
+/* Mobile hero: comfortable type, readable over the film, copy anchored low where the thumb is. */
+@media (max-width: 760px) {
+  .agora-v2 .portfolio-hero { align-items: flex-end; padding: 28px 6% 36px; }
+  .agora-v2 .hero h1 { font-size: clamp(32px, 9.4vw, 42px); line-height: 1.08; }
+  .agora-v2 .hero-copy p { font-size: 15px; line-height: 1.55; margin-block: 16px 22px; }
+  .agora-v2 .hero-copy .eyebrow { font-size: 10px; margin-bottom: 14px; }
+  .agora-v2 .v2-panorama:after { background: linear-gradient(180deg, #06142640 0%, #0614267a 38%, #061426eb 100%); }
+}

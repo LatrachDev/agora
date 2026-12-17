@@ -1,0 +1,114 @@
+{
+  "hero": "AGORA INVEST MÉDITERRANÉE accompagne les entrepreneurs français qui souhaitent créer, investir, s’implanter ou développer leur activité sur les marchés méditerranéens.",
+  "about": [
+    "Agora Invest Méditerranée est une association basée en France qui facilite les échanges et les projets économiques entre la France et les territoires méditerranéens.",
+    "Nous créons des passerelles entre la France et les écosystèmes économiques locaux, en facilitant l’accès aux réseaux, aux interlocuteurs et aux relations professionnelles."
+  ],
+  "servicesIntro": [
+    "Se développer dans un nouvel environnement demande de comprendre son fonctionnement, de savoir à qui s’adresser et de pouvoir établir des relations de confiance.",
+    "Notre rôle n’est pas de faire à votre place, mais de vous aider à avancer avec les bons repères et les bonnes connexions."
+  ],
+  "services": [
+    [
+      "Comprendre l’environnement local",
+      "Mieux appréhender les réalités économiques, les acteurs et les spécificités du territoire."
+    ],
+    [
+      "Structurer votre démarche",
+      "Clarifier vos besoins, organiser votre projet et préparer les prochaines étapes."
+    ],
+    [
+      "Accéder au terrain",
+      "Participer à des rencontres et actions professionnelles pour découvrir directement les écosystèmes locaux."
+    ],
+    [
+      "Trouver les bonnes connexions",
+      "Faciliter les échanges avec des entreprises, entrepreneurs, investisseurs, experts et partenaires locaux."
+    ],
+    [
+      "Identifier les bons interlocuteurs",
+      "Vous orienter vers les organismes, institutions et professionnels pertinents selon votre démarche."
+    ]
+  ],
+  "audienceIntro": "Agora s’adresse aux professionnels basés en France qui souhaitent développer un projet ou une activité en Méditerranée.",
+  "audience": [
+    [
+      "Entrepreneurs & dirigeants",
+      "Vous souhaitez développer ou implanter votre activité."
+    ],
+    [
+      "Porteurs de projets",
+      "Vous avez une idée ou un projet que vous souhaitez structurer."
+    ],
+    [
+      "Investisseurs",
+      "Vous souhaitez explorer de nouvelles possibilités d’investissement."
+    ],
+    [
+      "Entreprises",
+      "Vous souhaitez développer vos activités, vos échanges ou vos partenariats."
+    ]
+  ],
+  "sea": "La Méditerranée rassemble des économies, des secteurs et des écosystèmes différents, avec des liens économiques importants entre l’Europe, l’Afrique et le Moyen-Orient.",
+  "opportunities": [
+    "Investissement",
+    "Création",
+    "Implantation",
+    "Développement commercial",
+    "Import-export",
+    "Partenariats"
+  ],
+  "seaEnd": "Mais chaque territoire possède ses propres réalités économiques, ses acteurs et son fonctionnement. Comprendre ces spécificités est essentiel pour construire des projets adaptés au terrain.",
+  "stats": [
+    [
+      "540 M",
+      "d’habitants dans le bassin méditerranéen"
+    ],
+    [
+      "21 pays",
+      "bordant directement la Méditerranée"
+    ],
+    [
+      "248 Md €",
+      "d’échanges de biens entre l’UE et les pays du voisinage méridional en 2025"
+    ],
+    [
+      "46 000 km",
+      "de littoral reliant trois continents"
+    ]
+  ],
+  "morocco": [
+    "Le Maroc occupe une place importante dans l’activité d’AGORA INVEST MÉDITERRANÉE.",
+    "L’association y a développé au fil du temps une expérience du terrain et un réseau professionnel local, notamment dans les domaines de la création d’entreprise, de l’investissement, de l’implantation, de l’import-export et du développement commercial.",
+    "Cette expérience constitue un point d’appui important pour accompagner aujourd’hui des projets dans une approche plus large de la Méditerranée."
+  ],
+  "steps": [
+    [
+      "Échanger",
+      "Nous commençons par comprendre votre projet, vos objectifs et vos besoins."
+    ],
+    [
+      "Structurer",
+      "Nous clarifions votre démarche et les principales étapes à envisager."
+    ],
+    [
+      "Orienter",
+      "Nous vous aidons à identifier les interlocuteurs et les démarches adaptés."
+    ],
+    [
+      "Connecter",
+      "Nous facilitons les mises en relation avec les acteurs économiques pertinents."
+    ],
+    [
+      "Développer",
+      "Nous vous accompagnons dans la construction de relations et d’opportunités."
+    ]
+  ],
+  "trips": "AGORA INVEST MÉDITERRANÉE organise et participe également à des rencontres et voyages professionnels permettant de découvrir les écosystèmes locaux et de rencontrer directement leurs acteurs.",
+  "contact": [
+    "Vous avez un projet de développement, d’investissement ou d’implantation en Méditerranée ?",
+    "Présentez-nous votre projet et échangeons sur la manière dont AGORA INVEST MÉDITERRANÉE peut vous accompagner et vous mettre en relation avec les bons interlocuteurs.",
+    "Nous vous répondrons dans les meilleurs délais."
+  ],
+  "newsletter": "Recevez nos actualités, événements, opportunités et informations utiles pour développer vos projets et vos activités en Méditerranée."
+}
